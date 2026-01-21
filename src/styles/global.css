@@ -1,0 +1,26 @@
+@import "./tokens.css";
+
+.card{
+  background:var(--card); border:1px solid var(--border);
+  border-radius:var(--radius); box-shadow:var(--shadow);
+}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  gap:8px; border:1px solid var(--border);
+  padding:10px 14px; border-radius:12px; font-weight:600; cursor:pointer;
+  background:var(--primary); color:white;
+  transition:transform .06s ease, background .2s ease;
+}
+.btn:hover{ background:var(--primary-600); transform:translateY(-1px) }
+.btn.ghost{ background:transparent; color:var(--ink); }
+.btn.danger{ background:var(--danger); border-color:#9a1341 }
+.btn.success{ background:var(--success); border-color:#0e6b3b }
+.input{
+  width:100%; background:var(--muted); color:var(--ink);
+  border:1px solid var(--border); border-radius:12px; padding:10px 12px;
+  outline:none;
+}
+.label{font-size:13px; color:var(--ink-dim); margin-bottom:6px; display:block}
+.row{display:flex; gap:12px; flex-wrap:wrap; align-items:center}
+.section-title{font-size:18px; margin:0 0 12px}
+h1,h2,h3{margin:0 0 8px}

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(dotnet build:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nFix: Include Kind field in Turn creation and all responses\n\n- TurnsController.Create: Now saves Kind from request DTO\n- TurnsController.GetRecent/GetPending: Include Kind in responses\n- WindowsController.TakeNext/Serve/Complete/Skip: Include Kind in responses\n- WindowsController.Complete: Set CompletedAt timestamp\n- WindowsController.Overview: Include Kind in WindowNowDto\n\nThis fixes the issue where turns were showing as null/NORMAL\neven though frontend was sending correct kind values.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(npm run dev:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
